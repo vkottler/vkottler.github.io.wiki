@@ -2,5 +2,7 @@
 * choose a "primitive" / element as top level
 * specify include path(s)
 * have a way to set variables (e.g. templating, math / ratio relationships)
-* colors / themes? (config?)
+* colors / themes? (config?)f
 * schemas!
+* including can provide params / attributes (e.g. primitives can be like "functions")
+  * maybe these should be global / inherited instead
