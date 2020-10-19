@@ -7,3 +7,4 @@
 * including can provide params / attributes (e.g. primitives can be like "functions")
   * maybe these should be global / inherited instead
   * probably want both
+* allow user to specify a "open preview" command
