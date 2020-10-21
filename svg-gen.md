@@ -18,4 +18,5 @@
   * can't assign variables twice
 * files picked up by includes become primitive keys
 * include requires coordinates plus canvas ratio, involves calling key like a function
-* figure out how to handle raw / primitive SVG (built-in functions / default includes?/
+* figure out how to handle raw / primitive SVG (built-in functions / default includes?)
+* svg reference: https://developer.mozilla.org/en-US/docs/Web/SVG/Element
