@@ -15,10 +15,10 @@ Do we also allow configuring generic tasks and post-processing steps?
 
 Find the boundary between config and code
 
-*resolve variables every config-load, don't resolve variables monolithically at the end*
+addressed ~*resolve variables every config-load, don't resolve variables monolithically at the end*~
 
-dict loader won't work, have to read from file
+addressed ~dict loader won't work, have to read from file~
 
-compile: put data (options for output format) into a build/cache dir with some name. Consumes configs, schemas, variables (all optional, besides configs)
+addressed ~compile: put data (options for output format) into a build/cache dir with some name. Consumes configs, schemas, variables (all optional, besides configs)~
 
-render: provide template dirs, relative path to template, path to monolithic config file
+addressed ~render: provide template dirs, relative path to template, path to monolithic config file~
