@@ -11,8 +11,23 @@
 * orange juice https://www.youtube.com/watch?v=j9hahNPqO8s
 * they reminisce over you
 * the real slim shady
+* dis generation - a tribe called quest
 
 ### Trap? ("NFL Type Beat")
 
 * Grove St. Party
 * Hurt
+
+### Workout
+
+* Renegade - hed p.e.
+* Gave Em Hope - meek mill
+
+### Low Income Housing Environment
+
+* https://www.youtube.com/watch?v=XH1Ou5MKhnU
+* Take a Walk - masta ace ("my neighborhood)
+
+### Party
+
+* Jordan Belfort
