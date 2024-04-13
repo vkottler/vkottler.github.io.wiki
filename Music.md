@@ -12,6 +12,7 @@
 * they reminisce over you
 * the real slim shady
 * dis generation - a tribe called quest
+* moon mountain - suma
 
 ### Trap? ("NFL Type Beat")
 
@@ -42,7 +43,13 @@
 * https://www.youtube.com/watch?v=H12TQ4mXtYY
 * a milli - lil wayne
 * gasoline - prof
+* wet - snoop dogg
+* timestretch - bassnectar
 
 ### Sample Chopping Chops
 
 * let the beat build - lil wayne
+
+### Intro One Trick Pony
+
+* the churn of the century - bassnectar
