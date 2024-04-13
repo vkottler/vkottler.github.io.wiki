@@ -28,6 +28,21 @@
 * https://www.youtube.com/watch?v=XH1Ou5MKhnU
 * Take a Walk - masta ace ("my neighborhood)
 
+### Being an Outcast
+
+* People are Strange = the doors
+
 ### Party
 
 * Jordan Belfort
+
+### Bass Testers
+
+* Hip-Hop - dead prez
+* https://www.youtube.com/watch?v=H12TQ4mXtYY
+* a milli - lil wayne
+* gasoline - prof
+
+### Sample Chopping Chops
+
+* let the beat build - lil wayne
