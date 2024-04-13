@@ -10,6 +10,7 @@
 * Zeldar
 * orange juice https://www.youtube.com/watch?v=j9hahNPqO8s
 * they reminisce over you
+* the real slim shady
 
 ### Trap? ("NFL Type Beat")
 
