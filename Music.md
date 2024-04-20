@@ -18,6 +18,8 @@
 * vats of urine - DANGERDOOM
 * Da Supafriendz - Vast Aire, MF DOOM (https://youtu.be/wK1xgqu2T64?si=on3CAuikpDZmv8rm&t=661)
 * that pt. 2
+* make better - intuition & equilibum
+** great question
 
 ### Trap? ("NFL Type Beat")
 
