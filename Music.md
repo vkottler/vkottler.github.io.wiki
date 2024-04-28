@@ -66,3 +66,4 @@
 * obviously for suckers (and probably a few more) https://www.youtube.com/watch?v=Ag1AKIl_2GM&t=515s
 * "the thing is this" Norm
 * "and he needs money!" carlin
+* "must be one of them gays" https://www.youtube.com/watch?v=Oseqh7SMIvo
