@@ -16,10 +16,6 @@
 * moon mountain - suma
 * made you look - nas
 * vats of urine - DANGERDOOM
-
-## Samples to Collect
-
-* obviously for suckers (and probably a few more) https://www.youtube.com/watch?v=Ag1AKIl_2GM&t=515s
 * Da Supafriendz - Vast Aire, MF DOOM (https://youtu.be/wK1xgqu2T64?si=on3CAuikpDZmv8rm&t=661)
 * that pt. 2
 * make better - intuition & equilibum
@@ -64,3 +60,9 @@
 ### Intro One Trick Pony
 
 * the churn of the century - bassnectar
+
+## Samples to Collect
+
+* obviously for suckers (and probably a few more) https://www.youtube.com/watch?v=Ag1AKIl_2GM&t=515s
+* "the thing is this" Norm
+* "and he needs money!" carlin
