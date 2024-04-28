@@ -68,3 +68,4 @@
 * "and he needs money!" carlin
 * "must be one of them gays" https://www.youtube.com/watch?v=Oseqh7SMIvo
 * put this to an instrumental https://www.youtube.com/watch?v=YkiQwVT8ij8
+* "complexity" https://www.youtube.com/watch?v=k0qmkQGqpM8
